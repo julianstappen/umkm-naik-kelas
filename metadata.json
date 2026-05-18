@@ -1,0 +1,8 @@
+{
+  "name": "UMKM Naik Kelas",
+  "description": "Asisten bisnis berbasis AI untuk pedagang kecil dan UMKM Indonesia untuk membantu promosi, strategi harga, dan panduan bisnis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
